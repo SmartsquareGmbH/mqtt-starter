@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.4.21"
 dokka = "2.3.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 kotlinter = "5.7.0"
 maven-publish = "0.37.0"
 versions-plugin = "0.67.0"
@@ -9,7 +9,7 @@ spring-boot = "4.2.0"
 hivemq-mqtt-client = "1.4.2"
 kluent = "1.73"
 junit = "6.1.3"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 testcontainers = "2.0.5"
 gradle = "9.4.1"
 
